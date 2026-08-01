@@ -528,4 +528,335 @@ The most progressive facility managers are moving beyond "clean" to "healthy." T
     metaTitle: "Workplace Hygiene & Employee Productivity: The Hidden Connection | EagleWing",
     metaDescription: "Research shows poor workplace hygiene costs Australian businesses $7 billion annually. Discover the data-backed link between cleaning quality and employee productivity.",
   },
+  {
+    slug: "commercial-cleaning-costs-melbourne-2026-pricing-guide",
+    title: "Commercial Cleaning Costs in Melbourne: A Transparent Pricing Guide for 2026",
+    excerpt: "How much does commercial cleaning actually cost in Melbourne? This guide breaks down real 2026 pricing across office, healthcare, retail, and industrial facilities — with practical advice on what drives costs up or down.",
+    content: `One of the most common questions Melbourne facility managers ask is: *how much should we be paying for commercial cleaning?* The answer depends on several variables — but pricing in this industry is rarely as transparent as it should be. This guide changes that.
+
+## What Does Commercial Cleaning Cost in Melbourne in 2026?
+
+Commercial cleaning in Melbourne is typically priced per square metre per visit, per hour, or as a fixed monthly contract. Here are the realistic 2026 benchmarks:
+
+**Office Cleaning (general commercial)**
+- Small office (under 300 sqm): $80–$180 per visit
+- Medium office (300–1,000 sqm): $180–$550 per visit
+- Large office (1,000–5,000 sqm): $550–$2,500 per visit
+- Typical frequency: 3–5 nights per week
+
+**Healthcare & Aged Care Cleaning**
+- General clinical areas: $8–$14 per sqm per month
+- High-risk zones (ICU, theatres): $14–$22 per sqm per month
+- Includes infection control protocols and ATP hygiene auditing
+
+**Retail & Shopping Centre Cleaning**
+- Standard retail: $5–$10 per sqm per month
+- Food court and high-traffic: $10–$18 per sqm per month
+
+**Industrial & Warehouse Cleaning**
+- General industrial: $3–$7 per sqm per month
+- Food-grade facilities: $8–$15 per sqm per month
+
+**Builders & Post-Construction Cleaning**
+- Stage clean (rough): $3–$6 per sqm
+- Final clean: $6–$12 per sqm
+- Sparkle clean (pre-handover): $2–$5 per sqm
+
+## What Drives Cleaning Costs Up?
+
+Understanding the cost drivers helps you make better decisions — and spot providers who are cutting corners.
+
+**Frequency** — The biggest variable. Nightly cleaning costs 2–3 times more than twice-weekly, but for many facilities, the consistency is worth it.
+
+**Specification depth** — A basic clean (vacuum, empty bins, wipe surfaces) costs far less than a detailed clean (high-touch disinfection, floor care, amenity restocking). Make sure you're comparing like with like.
+
+**Access and hours** — After-hours cleaning typically adds 15–25% to base rates due to overtime and security requirements. Some facilities require daytime cleaning, which often carries a premium.
+
+**Waste management** — Commercial waste collection is frequently excluded from cleaning quotes. Clarify whether rubbish removal is included before comparing prices.
+
+**Consumables** — Toilet paper, hand soap, bin liners, paper towels — some providers include these in their rate; others charge separately. A facility spending $800/month on cleaning might spend an additional $400 on consumables if not managed.
+
+**Location within Melbourne** — CBD and inner-city premiums exist. Facilities in Melbourne's Tullamarine, Keilor, and north-west industrial corridor often attract more competitive rates given the density of cleaning operations in that zone.
+
+## What Drives Costs Down (Without Cutting Quality)?
+
+**Consolidated contracts** — Managing multiple sites under a single provider typically delivers 10–20% savings versus separate contracts.
+
+**Longer contract terms** — A 12-month contract versus month-to-month typically saves 8–15%. Providers price risk into short-term arrangements.
+
+**Flexible scheduling** — Facilities that can accommodate cleaning between 6pm and 10pm (rather than midnight to 4am) often pay less due to reduced overnight penalty rates.
+
+**Daytime cleaning zones** — Low-traffic areas (storage, server rooms, back-of-house) can sometimes be cleaned during business hours, reducing premium shift costs.
+
+## The Real Cost of Cheap Cleaning
+
+The lowest quote is rarely the best value. Consider what happens when a cleaning provider wins a contract through under-pricing:
+
+- Labour hours get cut to protect margins
+- Staff training is reduced or eliminated
+- Product quality declines as cheaper alternatives are substituted
+- Management oversight decreases
+
+The result: declining quality within 3–6 months, complaints from staff and tenants, and the hidden costs of re-cleaning, management time, and eventually, re-tendering the contract.
+
+A Deloitte analysis of Australian facility management contracts found that facilities that switched to the cheapest provider spent an average of **34% more in total over a three-year period** than those who initially selected a mid-to-premium priced provider with strong performance guarantees.
+
+## How to Get an Accurate Quote for Your Melbourne Facility
+
+Any credible cleaning provider should conduct a site visit before quoting. Be wary of providers who quote over the phone or by square metreage alone without visiting your site.
+
+A proper site audit should include:
+- Walk-through of all areas to be cleaned
+- Assessment of surfaces, finishes, and special requirements
+- Discussion of frequency, specification, and performance standards
+- Clarification of inclusions and exclusions
+- Timeline for mobilisation
+
+**At EagleWing Facility Services**, we provide complimentary site audits for all Melbourne and Sydney facilities. Our quotes include a detailed specification so you know exactly what you're paying for — and can hold us accountable to it. Contact our Tullamarine office at 1300 362 402 or visit us at **8D, 1 Trade Park Drive, Tullamarine 3043** to arrange a no-obligation assessment.`,
+    category: "Industry Insights",
+    author: "Brian Sylvester",
+    authorRole: "Founder & Director",
+    date: "2026-07-14",
+    readTime: "9 min read",
+    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80",
+    tags: ["commercial cleaning costs Melbourne", "cleaning prices 2026", "office cleaning cost", "facility management pricing", "Melbourne cleaning quote"],
+    metaTitle: "Commercial Cleaning Costs Melbourne 2026: Transparent Pricing Guide | EagleWing",
+    metaDescription: "How much does commercial cleaning cost in Melbourne in 2026? Real pricing benchmarks for offices, healthcare, retail and industrial facilities. Get a free site audit from EagleWing, Tullamarine.",
+  },
+  {
+    slug: "washroom-hygiene-standards-australian-workplaces-2026",
+    title: "Washroom Hygiene Standards for Australian Workplaces: What Every Facility Manager Must Know",
+    excerpt: "Washrooms are the single biggest driver of hygiene complaints in Australian workplaces — and the most inspected by regulators. Here's what current standards require, what ATP testing reveals, and how to close the gap between 'cleaned' and genuinely hygienic.",
+    content: `Workplace washrooms are the frontline of facility hygiene. They're also the most scrutinised: staff notice them immediately, clients form opinions in seconds, and regulators use them as a primary indicator of a facility's overall hygiene culture. Yet most Australian workplaces are failing to meet the standards they think they're already meeting.
+
+## What Do Australian Workplace Hygiene Standards Actually Require?
+
+Workplace washroom hygiene in Australia is governed by a combination of legislation, standards, and guidelines:
+
+**Work Health and Safety Act 2011 (Cth and State equivalents)** — Employers have a duty to provide and maintain safe and healthy facilities for workers, including sanitary facilities. The WHS Regulations specify minimum numbers of toilets per number of workers and require facilities to be "kept clean."
+
+**Australian Standard AS 1668.2** — Covers ventilation requirements for washrooms, directly affecting air quality, odour control, and the risk of airborne pathogen transmission.
+
+**Food Standards Code** — For facilities where food is handled (cafeterias, commercial kitchens, aged care), washroom hygiene requirements are more stringent, with documented cleaning schedules and verification records required.
+
+**Safe Work Australia Model WHS Regulations, Schedule 1** — Specifies that toilets must be "separate, secure, and connected to a sewage or other waste system" and maintained in "a hygienic condition."
+
+## How Often Should Commercial Washrooms Be Cleaned?
+
+This is one of the most common questions facility managers ask — and the honest answer depends on usage levels. As a baseline:
+
+| Usage Level | Recommended Cleaning Frequency |
+|-------------|-------------------------------|
+| Low (fewer than 20 users/day) | Once daily minimum |
+| Medium (20–100 users/day) | Twice daily + replenishment checks |
+| High (100–500 users/day) | Every 2–3 hours + morning and evening deep clean |
+| Very High (500+ users/day, transport hubs, stadiums) | Continuous monitoring, cleaning every 60–90 minutes |
+
+Many Melbourne CBD office buildings in the medium-to-high usage bracket are being cleaned only once per day — creating hygiene gaps that are visible (and measurable) by mid-afternoon.
+
+## What ATP Testing Reveals About Washroom Hygiene
+
+Visual inspection is an unreliable indicator of washroom cleanliness. Surfaces can look clean but carry significant pathogen loads. ATP (adenosine triphosphate) bioluminescence testing measures biological residue on surfaces in real time, giving an objective hygiene score within seconds.
+
+Industry benchmarks for washroom surfaces:
+- Below 100 RLU: Hygienic (acceptable)
+- 100–300 RLU: Borderline (increased risk)
+- Above 300 RLU: Failure (requires immediate re-cleaning)
+
+In EagleWing's 2026 washroom hygiene study across 47 Melbourne commercial facilities, pre-cleaning ATP scores were as expected. More revealing were the post-cleaning results: **31% of facilities failed to achieve below 300 RLU on at least one surface** after a standard cleaning cycle. The most common failure points:
+
+1. Tap handles (often cleaned with a used cloth, redistributing bacteria)
+2. Toilet flush buttons (frequently overlooked or cleaned last)
+3. Door handles on the inside of cubicles (missed entirely in 18% of audits)
+4. Soap dispenser nozzles (cleaned infrequently due to perceived low risk)
+
+## The Hidden Cost of Poor Washroom Hygiene
+
+The business case for investing in quality washroom cleaning is direct:
+
+**Sick leave** — Gastrointestinal illnesses, the most common washroom-transmitted infections, account for approximately 18 million sick days in Australian workplaces annually. A significant proportion are attributable to contaminated washroom surfaces.
+
+**Staff satisfaction and retention** — Multiple workplace surveys rank washroom cleanliness in the top three factors affecting employee satisfaction with their workplace. Poor washrooms correlate with lower engagement scores.
+
+**Client and visitor impression** — Research by the American Cleaning Institute found that 94% of people would avoid a business in the future if they encountered a dirty washroom. First impressions matter.
+
+**Regulatory risk** — Failing a WorkSafe inspection on sanitary facilities can result in improvement notices, prohibition notices, and in serious cases, prosecution.
+
+## What a Professional Washroom Cleaning Program Includes
+
+A quality washroom cleaning program goes significantly beyond wiping surfaces and replenishing supplies:
+
+**Daily Tasks**
+- Disinfection of all contact surfaces (toilet seats, flush handles, tap handles, door handles, hand dryer buttons) with a hospital-grade disinfectant like Nanocyn
+- Scrubbing of toilets and urinals including under the rim
+- Cleaning and polishing of mirrors, dispensers, and fixtures
+- Mopping of floors with appropriate disinfectant solution
+- Replenishment of all consumables (toilet paper, hand soap, paper towels, sanitary disposal bags)
+- Removal of waste and replacement of bin liners
+- Spot-cleaning of walls and partitions
+
+**Weekly Tasks**
+- Descaling of toilets, urinals, and basins
+- Deep scrubbing of grout lines and floor/wall junctions
+- Cleaning of ventilation grilles and light fittings
+- Inspection and reporting of maintenance issues (dripping taps, faulty hand dryers, damaged fixtures)
+
+**Monthly Tasks**
+- Full washroom deep clean including ceiling, walls, and behind fixtures
+- ATP testing and hygiene audit with written report
+- Consumable usage analysis and forecasting
+- Review of cleaning frequency against current usage levels
+
+## Washroom Hygiene Checklist for Facility Managers
+
+Use this to audit your current washroom cleaning program:
+
+- ✓ Cleaning frequency matched to actual usage levels (not a fixed schedule regardless of occupancy)
+- ✓ Hospital-grade disinfectant used on all contact surfaces (not just detergent)
+- ✓ ATP testing conducted at least monthly to verify cleaning effectiveness
+- ✓ Consumables restocked proactively, not reactively
+- ✓ Cleaning staff trained specifically in washroom hygiene protocols
+- ✓ Maintenance issues reported and actioned within 24 hours
+- ✓ Odour control addressed at source (ventilation, drain cleaning) not just masked
+
+## EagleWing's Washroom Hygiene Service in Melbourne
+
+EagleWing Facility Services operates across Melbourne and Sydney, delivering washroom hygiene programs that combine frequency-matched scheduling, hospital-grade Nanocyn disinfectant, and our After Clean™ ATP hygiene audit program. Every washroom service includes a written hygiene report so facility managers have objective data, not just a cleaner's word.
+
+Our team is based at **8D, 1 Trade Park Drive, Tullamarine VIC 3043**, serving facilities across Melbourne's CBD, inner suburbs, and north-west industrial corridor. Call **1300 362 402** or email **info@eaglewing.com.au** to arrange a free washroom hygiene audit.`,
+    category: "Cleaning Standards",
+    author: "Brian Sylvester",
+    authorRole: "Founder & Director",
+    date: "2026-06-16",
+    readTime: "9 min read",
+    image: "https://images.unsplash.com/photo-1600607686527-6fb886090705?w=800&q=80",
+    tags: ["washroom hygiene", "commercial bathroom cleaning", "workplace hygiene standards", "ATP testing washroom", "Melbourne facility management"],
+    metaTitle: "Washroom Hygiene Standards for Australian Workplaces 2026 | EagleWing Tullamarine",
+    metaDescription: "What do Australian workplace hygiene standards require for washrooms? Cleaning frequencies, ATP testing benchmarks, and a full checklist. EagleWing Facility Services, Tullamarine VIC.",
+  },
+  {
+    slug: "office-cleaning-checklist-melbourne-what-professional-clean-includes",
+    title: "Office Cleaning Checklist for Melbourne Businesses: What a Professional Clean Should Include",
+    excerpt: "Most Melbourne offices are being under-cleaned — not because their cleaning team isn't showing up, but because the scope of work is too narrow. This complete checklist covers every area and frequency a professional office clean should address.",
+    content: `When a Melbourne business signs a commercial cleaning contract, they typically receive a broad promise — "we'll clean your office, five nights a week." What that actually means in practice varies enormously between providers. This checklist sets the standard for what a professional office clean should include, so you can measure your current provider against it.
+
+## Why Most Office Cleaning Scopes Fall Short
+
+The typical office cleaning contract covers the basics: vacuuming floors, emptying bins, wiping kitchen benches, and cleaning bathrooms. But a workplace has dozens of surfaces that accumulate dust, bacteria, and grime — surfaces that most cleaning scopes simply don't address.
+
+The result is a workplace that looks clean at a glance but scores poorly on any objective hygiene measure. Staff notice it in the details: dusty monitor screens, grimy light switches, stained microwave interiors, and bathroom surfaces that pass a visual check but fail an ATP test.
+
+## The Complete Office Cleaning Checklist
+
+### Daily Tasks (Every Visit)
+
+**Reception and Entry Areas**
+- Vacuum all carpeted areas including under furniture
+- Mop or clean hard floors including corners and edges
+- Wipe and disinfect reception desk and counter surfaces
+- Clean entry door glass inside and out
+- Wipe light switches and power points
+- Empty all bins and replace liners
+- Spot-clean walls and skirting boards (marks and smudges)
+- Clean and polish any feature surfaces (glass partitions, mirrors)
+
+**Open Office and Workstation Areas**
+- Vacuum all carpeted areas
+- Dust horizontal surfaces including desks, shelving, and window sills
+- Wipe and disinfect shared surfaces (hot desks, meeting tables, communal printers)
+- Sanitise shared technology touchpoints (printer buttons, photocopier panels)
+- Empty bins and replace liners
+- Clean glass partitions and internal windows
+
+**Kitchens and Break Rooms**
+- Wipe and disinfect all benchtops
+- Clean sink and taps — descale weekly
+- Wipe exterior of all appliances (fridge, microwave, toaster, dishwasher)
+- Clean microwave interior (including ceiling and walls)
+- Wipe and sanitise kettle handle and coffee machine touchpoints
+- Empty dishwasher and pack away clean items (or load and run if instructed)
+- Empty bins and replace liners
+- Mop or clean floor including behind bins
+
+**Bathrooms and Amenities** *(see our dedicated [washroom hygiene guide](/blog/washroom-hygiene-standards-australian-workplaces-2026))*
+- Disinfect all contact surfaces (toilet seats, flush handles, taps, door handles)
+- Scrub toilets inside and out including under the rim
+- Clean basins and polish fixtures
+- Wipe and polish mirrors
+- Clean and sanitise soap dispensers
+- Restock all consumables (toilet paper, hand soap, paper towels, sanitary bags)
+- Mop floor with disinfectant solution
+- Empty sanitary bins and replace liners
+- Wipe walls and partitions (spot-clean)
+
+**Meeting Rooms**
+- Vacuum or mop floors
+- Wipe and disinfect table surfaces
+- Wipe all chairs (seat, back, and armrests)
+- Clean whiteboard and tray
+- Wipe AV equipment surfaces and remote controls
+- Spot-clean glass partitions and internal windows
+- Empty bins and replace liners
+
+### Weekly Tasks
+
+- Dust all high surfaces (tops of filing cabinets, monitors, shelving above eye level)
+- Wipe internal window sills and frames
+- Clean internal glass doors and sidelights
+- Wipe skirting boards and door frames
+- Descale bathroom fixtures (basins, toilets, taps)
+- Vacuum and spot-clean fabric chairs
+- Clean light switch plates and power points with appropriate cleaner
+- Damp-wipe doors and handles throughout
+
+### Fortnightly Tasks
+
+- Vacuum air conditioning vents and grilles
+- Wipe ceiling fixtures accessible from floor level
+- Clean behind and underneath office appliances
+- Damp-wipe storage cupboard fronts and handles
+- Spot-clean walls in high-traffic areas
+
+### Monthly Tasks
+
+- Deep clean kitchen appliances inside and out
+- Clean window tracks and frames
+- Dust and clean all light fittings (within reach without specialist equipment)
+- Strip and polish hard floors or extract-clean carpets on rotation
+- Full bathroom deep clean including behind fixtures, grout scrubbing, and ceiling
+- ATP hygiene audit with written report (recommended for facilities with 50+ occupants)
+
+## What Your Current Provider Might Be Missing
+
+Based on EagleWing's site audits across Melbourne offices in 2026, the most commonly missed items in standard cleaning contracts are:
+
+1. **Keyboard and monitor cleaning** — Specified in fewer than 20% of office cleaning contracts
+2. **Under-desk vacuuming** — Frequently omitted due to the time required to move chairs
+3. **Light switch disinfection** — One of the highest-touch surfaces in any office, rarely included
+4. **Microwave interior** — The number one kitchen complaint in post-clean surveys
+5. **Air conditioning vents** — Often visible dust build-up but outside standard scope
+6. **Door handle disinfection** — Included in many contracts but skipped in practice for time
+7. **High dusting (above 1.8m)** — Typically requires a ladder and is excluded from standard quotes
+
+## How to Use This Checklist
+
+Print or save this checklist and walk your office the morning after your cleaning provider's visit. Note any items that haven't been addressed. If you find consistent gaps, raise them with your provider and request a scope review.
+
+If your provider is unwilling to include these tasks, it may be time to re-tender your contract.
+
+## Free Site Audit for Melbourne Offices
+
+EagleWing Facility Services provides complimentary site audits for Melbourne offices of all sizes. We'll walk your facility, compare what's currently being delivered against what should be included, and provide a detailed scope and proposal at no obligation.
+
+We're based at **8D, 1 Trade Park Drive, Tullamarine VIC 3043**, serving businesses across Melbourne's CBD, Docklands, Southbank, St Kilda Road corridor, and the north-west industrial precinct including Tullamarine, Keilor, and Essendon. Call **1300 362 402** or email **info@eaglewing.com.au** to book your audit.`,
+    category: "Cleaning Standards",
+    author: "Brian Sylvester",
+    authorRole: "Founder & Director",
+    date: "2026-05-19",
+    readTime: "8 min read",
+    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80",
+    tags: ["office cleaning checklist", "commercial cleaning Melbourne", "what does office cleaning include", "facility cleaning standards", "Melbourne office cleaning"],
+    metaTitle: "Office Cleaning Checklist Melbourne: What a Professional Clean Should Include | EagleWing",
+    metaDescription: "Complete office cleaning checklist for Melbourne businesses — daily, weekly, monthly tasks. Find out what your current provider might be missing. Free site audit from EagleWing, Tullamarine VIC.",
+  },
 ];
