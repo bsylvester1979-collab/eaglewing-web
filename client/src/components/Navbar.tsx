@@ -23,6 +23,7 @@ const navLinks = [
   { label: "Solutions", href: "#services", dropdown: solutionsDropdown },
   { label: "Technology", href: "/technology", dropdown: technologyDropdown },
   { label: "Blog", href: "/blog" },
+  { label: "Insights", href: "/insights/" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -41,6 +42,10 @@ export default function Navbar() {
   }, []);
 
   const handleNavClick = (href: string) => {
+    if (href === "/insights/") {
+      window.location.assign(href);
+      return;
+    }
     setMobileOpen(false);
     setOpenDropdown(null);
 

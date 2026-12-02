@@ -12,6 +12,7 @@ const quickLinks = [
   { label: "Technology", href: "/technology" },
   { label: "Our Process", href: "#process" },
   { label: "Blog", href: "/blog" },
+  { label: "Insights", href: "/insights/" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -46,6 +47,10 @@ export default function Footer() {
 
   const scrollTo = (href: string) => {
     if (href === "#") return;
+    if (href === "/insights/") {
+      window.location.assign(href);
+      return;
+    }
     if (href.startsWith("/")) {
       navigate(href);
       window.scrollTo({ top: 0, behavior: "smooth" });
