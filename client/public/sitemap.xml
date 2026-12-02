@@ -33,6 +33,12 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://www.eaglewing.com.au/insights/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Blog posts -->
   <url>
     <loc>https://www.eaglewing.com.au/blog/commercial-cleaning-costs-melbourne-2026-pricing-guide</loc>
