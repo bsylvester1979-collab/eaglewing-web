@@ -3,23 +3,23 @@
   "rewrites": [
     {
       "source": "/about",
-      "destination": "/index.html"
+      "destination": "/about.html"
     },
     {
       "source": "/technology",
-      "destination": "/index.html"
+      "destination": "/technology.html"
     },
     {
       "source": "/contact",
-      "destination": "/index.html"
+      "destination": "/contact.html"
     },
     {
       "source": "/blog",
-      "destination": "/index.html"
+      "destination": "/blog.html"
     },
     {
-      "source": "/blog/:path*",
-      "destination": "/index.html"
+      "source": "/blog/:slug",
+      "destination": "/blog/:slug.html"
     }
   ]
 }
