@@ -35,6 +35,7 @@ export default function Contact() {
     company: "",
     service: "",
     message: "",
+    source: "",
   });
   const [submitting, setSubmitting] = useState(false);
 
@@ -52,12 +53,13 @@ export default function Contact() {
           company: formData.company,
           service: formData.service,
           message: formData.message,
+          enquiry_source: formData.source || "Not provided",
         }),
       });
       const data = await res.json();
       if (data.ok) {
         toast.success("Thank you! We'll be in touch within 24 hours.");
-        setFormData({ name: "", email: "", phone: "", company: "", service: "", message: "" });
+        setFormData({ name: "", email: "", phone: "", company: "", service: "", message: "", source: "" });
       } else {
         toast.error("Something went wrong. Please try again or call us directly.");
       }
@@ -288,6 +290,23 @@ export default function Contact() {
                       className="w-full bg-white/5 border border-white/10 px-4 py-3 text-white font-body text-sm placeholder:text-white/30 focus:border-[#C8A84E]/50 focus:outline-none transition-colors resize-none"
                       placeholder="Tell us about your facility, size, and requirements..."
                     />
+                  </div>
+
+                  <div>
+                    <label htmlFor="enquiry-source" className="text-white/40 text-xs font-mono tracking-wider uppercase block mb-2">
+                      How did you hear about us? (Optional)
+                    </label>
+                    <select
+                      id="enquiry-source"
+                      value={formData.source}
+                      onChange={(e) => setFormData({ ...formData, source: e.target.value })}
+                      className="w-full bg-white/5 border border-white/10 px-4 py-3 text-white font-body text-sm focus:border-[#C8A84E]/50 focus:outline-none transition-colors"
+                    >
+                      <option value="" className="bg-[#111]">Select an option</option>
+                      {["Google Search", "ChatGPT", "Claude", "Gemini", "Referral", "Existing client", "Other"].map(source => (
+                        <option key={source} value={source} className="bg-[#111]">{source}</option>
+                      ))}
+                    </select>
                   </div>
 
                   <button
