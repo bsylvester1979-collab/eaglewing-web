@@ -72,7 +72,7 @@ At EagleWing, our proprietary Command™ platform delivers exactly this — real
 
 If your current cleaning provider can't show you real-time data on what's happening across your facilities, it's time to ask why. The technology exists. The question is whether your provider is willing to invest in it.
 
-**Ready to see what smart cleaning looks like in practice?** [Contact EagleWing](/blog#contact) for a free site audit and technology demonstration.`,
+**Ready to see what smart cleaning looks like in practice?** [Contact EagleWing](/contact) for a free site audit and technology demonstration.`,
     category: "Technology",
     author: "Brian Sylvester",
     authorRole: "Founder & Director",
@@ -145,7 +145,7 @@ Healthcare facilities should demand more from their cleaning providers than just
 
 At EagleWing, our healthcare cleaning teams undergo specialised infection control training that exceeds industry minimums. Our After Clean™ hygiene audit program uses ATP bioluminescence testing to verify cleaning effectiveness, providing facility managers with objective data rather than assumptions.
 
-**Is your healthcare facility meeting current infection control cleaning standards?** [Book a compliance audit](/blog#contact) with our specialist team.`,
+**Is your healthcare facility meeting current infection control cleaning standards?** [Book a compliance audit](/contact) with our specialist team.`,
     category: "Cleaning Standards",
     author: "Brian Sylvester",
     authorRole: "Founder & Director",
@@ -253,7 +253,7 @@ The cheapest quote is rarely the best value. Calculate the total cost of a clean
 
 A provider that costs 15% more but delivers consistent, verified, accountable results will always be better value than the cheapest option that requires constant management.
 
-**Looking for a commercial cleaning provider in Melbourne that operates differently?** [Request a site audit](/blog#contact) and see how EagleWing's intelligent approach compares.`,
+**Looking for a commercial cleaning provider in Melbourne that operates differently?** [Request a site audit](/contact) and see how EagleWing's intelligent approach compares.`,
     category: "Industry Insights",
     author: "Brian Sylvester",
     authorRole: "Founder & Director",
@@ -344,7 +344,7 @@ Moving to sustainable cleaning doesn't happen overnight. A realistic transition 
 
 At EagleWing, sustainability is built into our operating model — not bolted on as an afterthought. We use GECA-certified products exclusively, deploy water-efficient microfibre systems across all sites, and track environmental metrics as part of our standard reporting.
 
-**Want to understand how sustainable your current cleaning program is?** [Request a sustainability audit](/blog#contact) from our team.`,
+**Want to understand how sustainable your current cleaning program is?** [Request a sustainability audit](/contact) from our team.`,
     category: "Sustainability",
     author: "Brian Sylvester",
     authorRole: "Founder & Director",
@@ -438,7 +438,7 @@ Not all cleaning companies can deliver quality builders cleaning. Look for:
 
 Our builders cleaning teams are construction-site trained with White Card certification and specialised equipment for post-construction environments. We work with builders and project managers to integrate our cleaning schedule with the construction timeline, ensuring a flawless handover every time.
 
-**Have a construction project approaching handover?** [Get a builders cleaning quote](/blog#contact) tailored to your project.`,
+**Have a construction project approaching handover?** [Get a builders cleaning quote](/contact) tailored to your project.`,
     category: "Industry Insights",
     author: "Brian Sylvester",
     authorRole: "Founder & Director",
@@ -517,7 +517,7 @@ The most progressive facility managers are moving beyond "clean" to "healthy." T
 - Enhanced cleaning protocols during flu season
 - Communication programs that educate occupants about hygiene
 
-**Want to understand the hygiene performance of your workplace?** [Book a hygiene audit](/blog#contact) with EagleWing's specialist team.`,
+**Want to understand the hygiene performance of your workplace?** [Book a hygiene audit](/contact) with EagleWing's specialist team.`,
     category: "Workplace Health",
     author: "Brian Sylvester",
     authorRole: "Founder & Director",
